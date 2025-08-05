@@ -1,0 +1,14 @@
+C:\Users\Jackson Amoah\Dcit318Assignment1\bin\Debug\net8.0\Dcit318Assignment1.exe
+C:\Users\Jackson Amoah\Dcit318Assignment1\bin\Debug\net8.0\Dcit318Assignment1.deps.json
+C:\Users\Jackson Amoah\Dcit318Assignment1\bin\Debug\net8.0\Dcit318Assignment1.runtimeconfig.json
+C:\Users\Jackson Amoah\Dcit318Assignment1\bin\Debug\net8.0\Dcit318Assignment1.dll
+C:\Users\Jackson Amoah\Dcit318Assignment1\bin\Debug\net8.0\Dcit318Assignment1.pdb
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\Dcit318Assignment1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\Dcit318Assignment1.AssemblyInfoInputs.cache
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\Dcit318Assignment1.AssemblyInfo.cs
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\Dcit318Assignment1.csproj.CoreCompileInputs.cache
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\Dcit318Assignment1.dll
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\refint\Dcit318Assignment1.dll
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\Dcit318Assignment1.pdb
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\Dcit318Assignment1.genruntimeconfig.cache
+C:\Users\Jackson Amoah\Dcit318Assignment1\obj\Debug\net8.0\ref\Dcit318Assignment1.dll
